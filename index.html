@@ -621,7 +621,7 @@
         <div class="wrap">
           <h2>Projects</h2>
           <p class="lead">
-            Five projects across backend, DevOps, AI and desktop development.
+            Six projects across backend, DevOps, AI and desktop development.
             Open any card for the problem, approach and engineering.
           </p>
           <div class="grid" id="grid"></div>
@@ -775,6 +775,24 @@
             "React",
             "Vite",
           ],
+        },
+        {
+          n: "RepoLens",
+          tier: 2,
+          tag: "In progress · RAG codebase assistant",
+          repo: "https://github.com/shantanu994/repolens",
+          d: "A Python CLI for exploring codebases with source-code chunks and file/line metadata ready for retrieval-augmented questions.",
+          prob: "Understanding an unfamiliar repository means searching through files without consistent context or citations.",
+          sol: "RepoLens discovers Python files, chunks source code with file and line metadata, and stores the chunks in MongoDB so retrieval and interactive questions can build on top of them.",
+          eng: [
+            "Typer CLI with version and repository indexing commands",
+            "Recursive Python-file discovery that skips generated, dependency and build directories",
+            "Tree-sitter-based source chunking with file and line citations",
+            "MongoDB storage with repository-scoped chunk replacement",
+            "Pytest coverage for CLI wiring, chunk storage idempotency and repository isolation",
+            "Interactive retrieval and question answering are planned while the project is in early development",
+          ],
+          s: ["Python", "Typer", "Tree-sitter", "MongoDB", "Pytest"],
         },
         {
           n: "DeployX",
