@@ -187,6 +187,23 @@
         letter-spacing: -0.03em;
         margin: 22px 0 14px;
       }
+      .hero-title {
+        display: flex;
+        align-items: center;
+        gap: clamp(14px, 2.5vw, 22px);
+      }
+      .hero-title h1 {
+        min-width: 0;
+      }
+      .hero-title img {
+        width: clamp(68px, 10vw, 104px);
+        height: clamp(68px, 10vw, 104px);
+        flex: none;
+        object-fit: cover;
+        object-position: center 40%;
+        border: 2px solid var(--line);
+        border-radius: 50%;
+      }
       .role {
         color: var(--up);
         font-weight: 500;
@@ -575,7 +592,16 @@
             ><span class="dot"></span>Open to software engineering
             internships</span
           >
-          <h1>Shantanu Kulkarni</h1>
+          <div class="hero-title">
+            
+            <img
+              src="image/profile.png"
+              alt="Portrait of Shantanu Kulkarni"
+              width="1000"
+              height="1000"
+            />
+            <h1>Shantanu Kulkarni</h1>
+          </div>
           <p class="role">Computer Engineering student · Developer · Builder</p>
           <p class="sum">
             I build backend services, cloud pipelines and LLM-powered tools:
